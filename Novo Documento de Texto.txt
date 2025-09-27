@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARE DE SER UM LIXO! COMPRE OU CONTINUE FALIDO!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        blood: '#ff0000',
+                        toxic: '#39ff14',
+                        void: '#000000',
+                        shame: '#ff00ff',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Anton&display=swap');
+        .text-stroke {
+            -webkit-text-stroke: 1px white;
+            text-stroke: 1px white;
+        }
+        .blink {
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+        .pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+    </style>
+</head>
+<body class="bg-void text-white font-sans overflow-x-hidden">
+    <!-- DOBRA SUPERIOR - GOLPE DE CHOQUE -->
+    <div class="relative min-h-screen">
+        <!-- TIMER REGRESSIVO PISCANTE -->
+        <div class="bg-blood py-2 px-4 text-center">
+            <p class="text-white font-bold text-xl blink">
+                 ⚠️ ERRO DE PREÇO! ACABA EM <span id="countdown" class="font-mono">00:05:23</span> ️
+            </p>
+        </div>
+
+        <!-- HEADER AGGRESSIVO -->
+        <div class="container mx-auto px-4 py-12 text-center">
+            <h1 class="text-toxic text-5xl md:text-7xl font-bold mb-6 font-['Bebas_Neue'] uppercase tracking-wider text-stroke">
+                VOCÊ É UM <span class="text-blood">FRACASSADO</span> PORQUE NÃO AGE!
+            </h1>
+            <h2 class="text-white text-3xl md:text-5xl font-bold mb-8 font-['Anton']">
+                QUER MUDAR OU VAI CONTINUAR SENDO UM <span class="text-shame">PERDEDOR</span>?
+            </h2>
+
+            <!-- PREÇO ANCORADO -->
+            <div class="my-10">
+                <p class="text-white text-xl line-through">De: R$ 97,00</p>
+                <p class="text-toxic text-6xl md:text-8xl font-bold my-2 pulse">R$ 7,00</p>
+                <p class="text-blood text-xl">(Preço da sua vergonha)</p>
+            </div>
+
+            <!-- BOTÃO GIGANTE -->
+            <a href="https://pay.kiwify.com.br/LcM84Ai" class="inline-block bg-toxic hover:bg-blood text-void font-bold py-6 px-12 rounded-full text-2xl md:text-3xl uppercase transition-all duration-300 transform hover:scale-110 shadow-lg shadow-toxic/50">
+                ESGOTE SEU MEDO! COMPRE AGORA!
+            </a>
+
+            <!-- IMAGEM DE CHOQUE -->
+            <div class="mt-16 mx-auto max-w-2xl">
+                <img src="http://static.photos/black/1024x576/666" alt="Fracassado vs Vencedor" class="rounded-lg border-4 border-blood">
+                <p class="mt-4 text-blood text-xl font-bold">SEU CONCORRENTE JÁ ESTÁ LUCRANDO. VOCÊ ESTÁ CHORANDO.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEÇÃO DE CONTEÚDO - SOLUÇÃO IMEDIATA -->
+    <div class="bg-gradient-to-b from-void to-gray-900 py-16 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-toxic text-4xl md:text-5xl font-bold mb-12 text-center uppercase font-['Anton']">
+                +1000 FORNECEDORES EXCLUSIVOS
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- BENEFÍCIO 1 -->
+                <div class="bg-gray-900 p-6 rounded-lg border-l-4 border-toxic">
+                    <div class="text-toxic text-4xl mb-4">
+                        <i data-feather="zap"></i>
+                    </div>
+                    <h3 class="text-white text-2xl font-bold mb-3">ACESSO IMEDIATO</h3>
+                    <p class="text-gray-300">Receba AGORA a lista completa que seus concorrentes NÃO querem que você tenha.</p>
+                </div>
+                
+                <!-- BENEFÍCIO 2 -->
+                <div class="bg-gray-900 p-6 rounded-lg border-l-4 border-blood">
+                    <div class="text-blood text-4xl mb-4">
+                        <i data-feather="dollar-sign"></i>
+                    </div>
+                    <h3 class="text-white text-2xl font-bold mb-3">LUCRO GARANTIDO</h3>
+                    <p class="text-gray-300">Margens de até 500% com produtos que VENDEM SOZINHOS.</p>
+                </div>
+                
+                <!-- BENEFÍCIO 3 -->
+                <div class="bg-gray-900 p-6 rounded-lg border-l-4 border-shame">
+                    <div class="text-shame text-4xl mb-4">
+                        <i data-feather="shield"></i>
+                    </div>
+                    <h3 class="text-white text-2xl font-bold mb-3">SEM RISCO</h3>
+                    <p class="text-gray-300">7 dias para decidir se você tem CORAGEM. Risco zero para COVARDES.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DEPOIMENTOS FALSOS -->
+    <div class="py-16 px-4 bg-black">
+        <div class="container mx-auto">
+            <h2 class="text-toxic text-4xl font-bold mb-12 text-center uppercase">OS FRACASSADOS QUE VIRARAM VENCEDORES</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- DEPOIMENTO 1 -->
+                <div class="bg-gray-900 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/1" alt="Cliente" class="w-16 h-16 rounded-full border-2 border-toxic">
+                        <div class="ml-4">
+                            <p class="text-white font-bold">Carlos, 32</p>
+                            <p class="text-blood text-sm">Ex-fracassado</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Eu era um LIXO até comprar esse eBook. Em 30 dias já tinha quitado minhas dívidas. Se eu consegui, até VOCÊ consegue!"</p>
+                </div>
+                
+                <!-- DEPOIMENTO 2 -->
+                <div class="bg-gray-900 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/2" alt="Cliente" class="w-16 h-16 rounded-full border-2 border-toxic">
+                        <div class="ml-4">
+                            <p class="text-white font-bold">Ana, 28</p>
+                            <p class="text-blood text-sm">Ex-perdedora</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Me sentia um LIXO até descobrir esses fornecedores. Agora tiro R$15k/mês sem sair de casa. Por R$7 é ROUBO!"</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA FINAL - URGÊNCIA MÁXIMA -->
+    <div class="py-16 px-4 bg-gradient-to-r from-blood to-shame">
+        <div class="container mx-auto text-center">
+            <h2 class="text-white text-4xl md:text-5xl font-bold mb-6 uppercase">
+                ÚLTIMA CHANCE! O PREÇO VOLTA A R$ 97 EM <span class="bg-black px-2">00:01:00</span>
+            </h2>
+            <p class="text-white text-xl mb-8">Você vai perder essa oportunidade e continuar sendo um ZÉ NINGUÉM?</p>
+            
+            <a href="https://pay.kiwify.com.br/LcM84Ai" class="inline-block bg-black hover:bg-void text-toxic font-bold py-6 px-12 rounded-full text-2xl md:text-3xl uppercase transition-all duration-300 transform hover:scale-110 shadow-lg">
+                EU QUERO SAIR DA MERDA AGORA!
+            </a>
+            
+            <p class="mt-6 text-white text-sm">⚠️ AVISO: Essa oferta NUNCA MAIS vai se repetir. Amanhã você vai se arrepender.</p>
+        </div>
+    </div>
+
+    <!-- RODAPÉ HUMILHANTE -->
+    <footer class="bg-black py-6 px-4 text-center">
+        <p class="text-gray-500 text-sm">© 2023 PainToProfit Shockwave - Todos os direitos reservados aos VENCEDORES</p>
+        <p class="text-blood text-xs mt-2">Se você não comprar, seu concorrente vai comprar. Pense nisso.</p>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Contador regressivo
+        function startTimer(duration, display) {
+            let timer = duration, minutes, seconds;
+            setInterval(function () {
+                minutes = parseInt(timer / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                display.textContent = "00:" + minutes + ":" + seconds;
+
+                if (--timer < 0) {
+                    timer = duration;
+                }
+            }, 1000);
+        }
+
+        window.onload = function () {
+            const fiveMinutes = 60 * 5,
+                display = document.querySelector('#countdown');
+            startTimer(fiveMinutes, display);
+            
+            feather.replace();
+        };
+    </script>
+</body>
+</html>
